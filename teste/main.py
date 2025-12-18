@@ -41,11 +41,6 @@ class FiltrarKeys(QObject):
     Print1 = Signal()
     Deletar = Signal()
 
-
-    def __init__(self, /, parent =None):
-        super().__init__(parent)
-
-
     def eventFilter(self, watched, event:QKeyEvent):
         if QEvent.type(event) == QEvent.KeyPress:
             key = event.key()
